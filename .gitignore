@@ -1,0 +1,12 @@
+# Ignore folders
+bin/
+obj/
+.vs/
+.idea/
+
+# Ignore spesific file formats
+*.db-shm
+*.db-wal
+
+# Specific file
+appsettings.Development.json
